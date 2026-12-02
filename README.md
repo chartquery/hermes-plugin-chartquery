@@ -132,7 +132,7 @@ Style it with `color`, `background` (or `transparent`), `dot_type` (`rounded`, `
 
 ## What it does on your machine
 
-- **Network:** calls `https://api.chartquery.com` only, with your `CHARTQUERY_API_KEY`. Calls use credits on your ChartQuery account. The data you chart is sent to ChartQuery, and the images are stored there behind public links until they expire.
+- **Network:** calls `https://api.chartquery.com` only, with your `CHARTQUERY_API_KEY`. Calls use credits on your ChartQuery account. The data you chart is sent to ChartQuery, and the images are stored there behind public links until they expire. A redirect to any other address is refused, so the key never leaves the API host.
 - **Credentials:** reads the key only through Hermes's secret scope. It stores nothing.
 - **Nothing else:** no files written, no processes started, no telemetry, no self-update. Standard library only, no dependencies.
 

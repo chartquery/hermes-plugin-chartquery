@@ -1,5 +1,5 @@
 name: chartquery
-version: 1.1.0
+version: 1.1.1
 description: "Charts, diagrams, QR codes and barcodes for Hermes: Chart.js charts from a config or a plain-words prompt, Mermaid, D2, PlantUML and 25 more diagram languages, styled QR codes and 25+ barcode types, returned as shareable image links, through the ChartQuery API."
 author: ChartQuery
 license: MIT
